@@ -6,14 +6,10 @@
 
 ## Equipe
 
-**Nome do time:** ____________________
+**Nome do time:** Livia
 
 | Nome | Matrícula | Usuário do GitHub |
-| --- | --- | --- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Livia de Vasconcelos Melo | 2269277 | meloliv |
 
 ## O cenário
 
